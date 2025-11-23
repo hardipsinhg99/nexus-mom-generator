@@ -1,0 +1,7 @@
+{
+  "name": "Nexus MoM Generator",
+  "description": "A modern AI-powered tool to generate structured Minutes of Meeting from audio recordings or transcripts.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
